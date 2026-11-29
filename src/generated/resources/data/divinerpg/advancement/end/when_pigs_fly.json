@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:end/elytra",
   "criteria": {
-    "get_angelic_armor": {
+    "obtain_angelic_armor": {
       "conditions": {
         "items": [
           {
@@ -26,7 +26,6 @@
       "translate": "advancement.divinerpg.end.when_pigs_fly.desc"
     },
     "frame": "challenge",
-    "hidden": true,
     "icon": {
       "id": "divinerpg:angelic_helmet"
     },
@@ -36,7 +35,7 @@
   },
   "requirements": [
     [
-      "get_angelic_armor"
+      "obtain_angelic_armor"
     ]
   ],
   "rewards": {

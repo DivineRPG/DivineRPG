@@ -24,7 +24,6 @@
     "icon": {
       "id": "minecraft:bone"
     },
-    "show_toast": false,
     "title": {
       "translate": "advancement.divinerpg.adventure.thick_of_it"
     }

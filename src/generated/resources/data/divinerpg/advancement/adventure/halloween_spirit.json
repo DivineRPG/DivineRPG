@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:adventure/root",
+  "parent": "minecraft:adventure/trade",
   "criteria": {
     "talk_to_jack_o_man": {
       "conditions": {

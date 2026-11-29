@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:vethea/lunar_emissary",
   "criteria": {
-    "get_everbright": {
+    "obtain_everbright": {
       "conditions": {
         "items": [
           {
@@ -11,7 +11,7 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
-    "get_everfright": {
+    "obtain_everfright": {
       "conditions": {
         "items": [
           {
@@ -21,7 +21,7 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
-    "get_everlight": {
+    "obtain_everlight": {
       "conditions": {
         "items": [
           {
@@ -31,7 +31,7 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
-    "get_evernight": {
+    "obtain_evernight": {
       "conditions": {
         "items": [
           {
@@ -41,7 +41,7 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
-    "get_eversight": {
+    "obtain_eversight": {
       "conditions": {
         "items": [
           {
@@ -66,19 +66,19 @@
   },
   "requirements": [
     [
-      "get_everbright"
+      "obtain_everbright"
     ],
     [
-      "get_everfright"
+      "obtain_everfright"
     ],
     [
-      "get_everlight"
+      "obtain_everlight"
     ],
     [
-      "get_evernight"
+      "obtain_evernight"
     ],
     [
-      "get_eversight"
+      "obtain_eversight"
     ]
   ],
   "rewards": {

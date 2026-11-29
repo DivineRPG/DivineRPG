@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:iceika/root",
   "criteria": {
-    "get_snowflake": {
+    "obtain_snowflake": {
       "conditions": {
         "items": [
           {
@@ -26,7 +26,7 @@
   },
   "requirements": [
     [
-      "get_snowflake"
+      "obtain_snowflake"
     ]
   ]
 }

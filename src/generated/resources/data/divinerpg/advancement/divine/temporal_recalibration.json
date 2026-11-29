@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:divine/freezing_fire",
   "criteria": {
-    "get_frozen_clock": {
+    "obtain_frozen_clock": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_frozen_clock"
+      "obtain_frozen_clock"
     ]
   ]
 }

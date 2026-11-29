@@ -63,15 +63,9 @@
   },
   "requirements": [
     [
-      "tame_fyracryx"
-    ],
-    [
-      "tame_seimer"
-    ],
-    [
-      "tame_paratiku"
-    ],
-    [
+      "tame_fyracryx",
+      "tame_seimer",
+      "tame_paratiku",
       "tame_golem_of_rejuvenation"
     ]
   ]

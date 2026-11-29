@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:arcana/root",
   "criteria": {
-    "get_arcana_potion": {
+    "obtain_arcana_potion": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_arcana_potion"
+      "obtain_arcana_potion"
     ]
   ]
 }

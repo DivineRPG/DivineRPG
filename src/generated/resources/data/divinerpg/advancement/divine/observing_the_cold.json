@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:divine/crystallization",
   "criteria": {
-    "get_snow_globe": {
+    "obtain_snow_globe": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_snow_globe"
+      "obtain_snow_globe"
     ]
   ]
 }

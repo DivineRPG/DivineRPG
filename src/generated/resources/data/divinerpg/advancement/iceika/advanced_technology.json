@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:iceika/chocolate_ore",
   "criteria": {
-    "get_oxdrite_tech": {
+    "obtain_oxdrite_tech": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_oxdrite_tech"
+      "obtain_oxdrite_tech"
     ]
   ]
 }

@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:divine/devoid_of_light",
   "criteria": {
-    "get_shadow_coins": {
+    "obtain_shadow_coins": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_shadow_coins"
+      "obtain_shadow_coins"
     ]
   ]
 }

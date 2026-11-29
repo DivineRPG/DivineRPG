@@ -8,7 +8,7 @@
           "blocks": "divinerpg:infusion_table"
         }
       },
-      "trigger": "minecraft:placed_block"
+      "trigger": "minecraft:default_block_use"
     }
   },
   "display": {

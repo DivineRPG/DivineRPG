@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:divine/deep_blue",
   "criteria": {
-    "get_shadow_dust": {
+    "obtain_shadow_dust": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_shadow_dust"
+      "obtain_shadow_dust"
     ]
   ]
 }

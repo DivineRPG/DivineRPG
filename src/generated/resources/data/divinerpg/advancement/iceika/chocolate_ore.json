@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:iceika/root",
   "criteria": {
-    "get_oxdrite_ingot": {
+    "obtain_oxdrite_ingot": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_oxdrite_ingot"
+      "obtain_oxdrite_ingot"
     ]
   ]
 }

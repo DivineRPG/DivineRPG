@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:iceika/icy_catacombs",
   "criteria": {
-    "get_icy_bricks": {
+    "obtain_icy_bricks": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_icy_bricks"
+      "obtain_icy_bricks"
     ]
   ]
 }

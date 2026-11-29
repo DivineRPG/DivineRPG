@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:adventure/root",
   "criteria": {
-    "get_terran_shards": {
+    "obtain_terran_shards": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_terran_shards"
+      "obtain_terran_shards"
     ]
   ]
 }

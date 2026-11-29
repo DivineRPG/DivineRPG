@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:adventure/earthbound",
   "criteria": {
-    "get_terran_shifter": {
+    "obtain_terran_shifter": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_terran_shifter"
+      "obtain_terran_shifter"
     ]
   ]
 }

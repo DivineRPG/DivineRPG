@@ -8,7 +8,7 @@
           "blocks": "divinerpg:altar_of_corruption"
         }
       },
-      "trigger": "minecraft:placed_block"
+      "trigger": "minecraft:default_block_use"
     }
   },
   "display": {

@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:adventure/root",
+  "parent": "minecraft:adventure/trade",
   "criteria": {
     "trade_with_livestock_merchant": {
       "conditions": {

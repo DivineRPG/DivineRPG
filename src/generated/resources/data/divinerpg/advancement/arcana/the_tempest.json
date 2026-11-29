@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:arcana/root",
   "criteria": {
-    "get_storm_sword": {
+    "obtain_storm_sword": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_storm_sword"
+      "obtain_storm_sword"
     ]
   ]
 }

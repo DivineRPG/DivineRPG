@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:nether/tormented_souls",
   "criteria": {
-    "get_hellstone_ingot": {
+    "obtain_hellstone_ingot": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_hellstone_ingot"
+      "obtain_hellstone_ingot"
     ]
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "parent": "minecraft:adventure/root",
+  "parent": "divinerpg:adventure/jungle_stegosaurus_slayer",
   "criteria": {
-    "get_jungle_hook": {
+    "obtain_jungle_hook": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_jungle_hook"
+      "obtain_jungle_hook"
     ]
   ]
 }

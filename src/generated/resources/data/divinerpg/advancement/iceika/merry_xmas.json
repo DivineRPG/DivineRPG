@@ -1,0 +1,55 @@
+{
+  "parent": "divinerpg:iceika/what_makes_you_beautiful",
+  "criteria": {
+    "drink_grog": {
+      "conditions": {
+        "item": {
+          "components": {
+            "minecraft:potion_contents": {
+              "potion": "divinerpg:grog"
+            }
+          }
+        },
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:equipment": {
+              "chest": {
+                "items": "divinerpg:santa_chestplate"
+              },
+              "feet": {
+                "items": "divinerpg:santa_boots"
+              },
+              "head": {
+                "items": "divinerpg:santa_helmet"
+              },
+              "legs": {
+                "items": "divinerpg:santa_leggings"
+              }
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.divinerpg.iceika.merry_xmas.desc"
+    },
+    "frame": "goal",
+    "hidden": true,
+    "icon": {
+      "id": "divinerpg:santa_helmet"
+    },
+    "title": {
+      "translate": "advancement.divinerpg.iceika.merry_xmas"
+    }
+  },
+  "requirements": [
+    [
+      "drink_grog"
+    ]
+  ]
+}

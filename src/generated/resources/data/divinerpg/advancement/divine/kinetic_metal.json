@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:divine/the_real_stuff",
   "criteria": {
-    "get_arlemite_ingot": {
+    "obtain_arlemite_ingot": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_arlemite_ingot"
+      "obtain_arlemite_ingot"
     ]
   ]
 }

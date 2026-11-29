@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:iceika/root",
   "criteria": {
-    "get_in_icy_catacombs": {
+    "obtain_in_icy_catacombs": {
       "conditions": {
         "player": {
           "type": "minecraft:entity_properties",
@@ -30,7 +30,7 @@
   },
   "requirements": [
     [
-      "get_in_icy_catacombs"
+      "obtain_in_icy_catacombs"
     ]
   ]
 }

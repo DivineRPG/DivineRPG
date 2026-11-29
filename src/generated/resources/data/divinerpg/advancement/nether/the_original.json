@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:nether/root",
   "criteria": {
-    "get_torridite_ingot": {
+    "obtain_torridite_ingot": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_torridite_ingot"
+      "obtain_torridite_ingot"
     ]
   ]
 }

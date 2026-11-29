@@ -41,6 +41,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "divine_hoe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "divinerpg:divine_hoe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "divine_leggings": {
       "conditions": {
         "items": [
@@ -56,16 +66,6 @@
         "items": [
           {
             "items": "divinerpg:divine_pickaxe"
-          }
-        ]
-      },
-      "trigger": "minecraft:inventory_changed"
-    },
-    "divine_shickaxe": {
-      "conditions": {
-        "items": [
-          {
-            "items": "divinerpg:divine_shickaxe"
           }
         ]
       },
@@ -106,6 +106,9 @@
   },
   "requirements": [
     [
+      "divine_sword"
+    ],
+    [
       "divine_helmet"
     ],
     [
@@ -118,19 +121,16 @@
       "divine_boots"
     ],
     [
-      "divine_sword"
-    ],
-    [
-      "divine_axe"
+      "divine_shovel"
     ],
     [
       "divine_pickaxe"
     ],
     [
-      "divine_shovel"
+      "divine_axe"
     ],
     [
-      "divine_shickaxe"
+      "divine_hoe"
     ]
   ],
   "rewards": {

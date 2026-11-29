@@ -1,7 +1,7 @@
 {
   "parent": "divinerpg:iceika/root",
   "criteria": {
-    "get_seng_fur": {
+    "obtain_seng_fur": {
       "conditions": {
         "items": [
           {
@@ -25,7 +25,7 @@
   },
   "requirements": [
     [
-      "get_seng_fur"
+      "obtain_seng_fur"
     ]
   ]
 }
