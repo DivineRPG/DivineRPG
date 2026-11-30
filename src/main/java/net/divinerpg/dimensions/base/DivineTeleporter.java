@@ -13,6 +13,12 @@ import net.minecraft.util.MathHelper;
 import net.minecraft.world.ChunkCoordIntPair;
 import net.minecraft.world.Teleporter;
 import net.minecraft.world.WorldServer;
+import net.minecraft.world.chunk.Chunk;
+import net.minecraft.world.chunk.storage.AnvilChunkLoader;
+import net.minecraft.world.chunk.storage.ExtendedBlockStorage;
+import net.minecraft.world.chunk.storage.IChunkLoader;
+import net.minecraft.world.gen.ChunkProviderServer;
+import cpw.mods.fml.relauncher.ReflectionHelper;
 
 public class DivineTeleporter extends Teleporter {
 
@@ -31,6 +37,48 @@ public class DivineTeleporter extends Teleporter {
         this.portal = portal;
         this.frameBlock = frameBlock;
         this.random = new Random(worldServer.getSeed());
+    }
+
+    /**
+     * The nearest portal block (the lowest in its column) within the radius, or null. The search used to call getBlock for every
+     * block of a 257 x 257 square over the whole world height (about 17 million calls, generating all 289 chunks around) on
+     * every entry, since the teleporter and its cache are created anew each time. Here it reads the chunk arrays, skips empty
+     * sections and only looks at chunks that already exist: a portal cannot be in a chunk that was never generated.
+     */
+    protected int[] findPortal(Entity entity, int ex, int ez, int radius) {
+        ChunkProviderServer cps = this.worldServerInstance.theChunkProviderServer;
+        IChunkLoader loader = ReflectionHelper.getPrivateValue(ChunkProviderServer.class, cps, "currentChunkLoader", "field_73247_e");
+        double best = -1;
+        int[] at = null;
+        for (int cx = (ex - radius) >> 4; cx <= (ex + radius) >> 4; cx++) {
+            for (int cz = (ez - radius) >> 4; cz <= (ez + radius) >> 4; cz++) {
+                if (!cps.chunkExists(cx, cz)
+                    && !(loader instanceof AnvilChunkLoader && ((AnvilChunkLoader) loader).chunkExists(this.worldServerInstance, cx, cz))) continue;
+                Chunk c = this.worldServerInstance.getChunkFromChunkCoords(cx, cz);
+                for (ExtendedBlockStorage s : c.getBlockStorageArray()) {
+                    if (s == null || s.isEmpty()) continue;
+                    for (int ly = 0; ly < 16; ly++) {
+                        for (int lx = 0; lx < 16; lx++) {
+                            int bx = (cx << 4) + lx;
+                            if (Math.abs(bx - ex) > radius) continue;
+                            for (int lz = 0; lz < 16; lz++) {
+                                if (s.getBlockByExtId(lx, ly, lz) != portal) continue;
+                                int bz = (cz << 4) + lz, by = s.getYLocation() + ly;
+                                if (Math.abs(bz - ez) > radius) continue;
+                                if (by > 0 && c.getBlock(lx, by - 1, lz) == portal) continue; // not the lowest in the column
+                                double dx = bx + 0.5 - entity.posX, dy = by + 0.5 - entity.posY, dz = bz + 0.5 - entity.posZ;
+                                double d = dx * dx + dy * dy + dz * dz;
+                                if (best < 0 || d < best) {
+                                    best = d;
+                                    at = new int[] { bx, by, bz };
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        return at;
     }
 
     @Override
@@ -87,27 +135,12 @@ public class DivineTeleporter extends Teleporter {
             portalposition.lastUpdateTime = this.worldServerInstance.getTotalWorldTime();
             flag = false;
         } else {
-            for (l3 = l - short1; l3 <= l + short1; ++l3) {
-                double d4 = (double) l3 + 0.5D - entity.posX;
-
-                for (int l1 = i1 - short1; l1 <= i1 + short1; ++l1) {
-                    double d5 = (double) l1 + 0.5D - entity.posZ;
-
-                    for (int i2 = this.worldServerInstance.getActualHeight() - 1; i2 >= 0; --i2) {
-                        if (this.worldServerInstance.getBlock(l3, i2, l1) == portal) {
-                            while (this.worldServerInstance.getBlock(l3, i2 - 1, l1) == portal)
-                                --i2;
-                            d7 = (double) i2 + 0.5D - entity.posY;
-                            double d8 = d4 * d4 + d7 * d7 + d5 * d5;
-                            if (d3 < 0.0D || d8 < d3) {
-                                d3 = d8;
-                                i = l3;
-                                j = i2;
-                                k = l1;
-                            }
-                        }
-                    }
-                }
+            int[] at = findPortal(entity, l, i1, short1);
+            if (at != null) {
+                d3 = 0.0D;
+                i = at[0];
+                j = at[1];
+                k = at[2];
             }
         }
 
