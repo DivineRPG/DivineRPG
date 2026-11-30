@@ -1,5 +1,7 @@
 package net.divinerpg.dimensions.vethea.village;
 
+import net.divinerpg.dimensions.vethea.VetheaGen;
+
 import java.util.ArrayList;
 import java.util.Random;
 
@@ -77,7 +79,7 @@ public class WorldGenVillageIsland extends WorldGenerator
 				{
 					int var1 = par2.nextInt(5);
 					int var2 = y + (int)(radius - i)/2 + 1;
-					while (!par1World.isAirBlock((int)Math.round(x + Math.sin(j) * (i - par2.nextInt(2))), var2, (int)Math.round(z + Math.cos(j) * (i - par2.nextInt(2)))))
+					while (!VetheaGen.isAirBlock(par1World, (int)Math.round(x + Math.sin(j) * (i - par2.nextInt(2))), var2, (int)Math.round(z + Math.cos(j) * (i - par2.nextInt(2)))))
 					{
 						var2++;
 					}

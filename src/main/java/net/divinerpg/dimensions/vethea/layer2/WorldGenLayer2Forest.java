@@ -1,5 +1,7 @@
 package net.divinerpg.dimensions.vethea.layer2;
 
+import net.divinerpg.dimensions.vethea.VetheaGen;
+
 import java.util.Random;
 
 import net.divinerpg.utils.blocks.VetheaBlocks;
@@ -47,7 +49,7 @@ public class WorldGenLayer2Forest extends WorldGenerator
                     {
                         if (var8 >= 0 && var8 < 256)
                         {
-                            Block b = world.getBlock(var10, var8, var11);
+                            Block b = VetheaGen.getBlock(world, var10, var8, var11);
 
                             Block block = b;
 
@@ -64,11 +66,11 @@ public class WorldGenLayer2Forest extends WorldGenerator
                 }
             }
 
-                Block b1 = world.getBlock(par3, par4 - 1, par5);
+                Block b1 = VetheaGen.getBlock(world, par3, par4 - 1, par5);
 
                 if ((b1 == VetheaBlocks.dreamGrass || b1 == VetheaBlocks.dreamDirt) && par4 < 256 - var6 - 1)
                 {
-                    world.setBlock(par3, par4 - 1, par5, VetheaBlocks.dreamDirt);
+                    VetheaGen.setBlock(world, par3, par4 - 1, par5, VetheaBlocks.dreamDirt);
                     int var16;
 
                     for (var16 = par4 - 3 + var6; var16 <= par4 + var6; ++var16)
@@ -84,12 +86,12 @@ public class WorldGenLayer2Forest extends WorldGenerator
                             {
                                 int var15 = var14 - par5;
 
-                                Block block = world.getBlock(var12, var16, var14);
+                                Block block = VetheaGen.getBlock(world, var12, var16, var14);
                                 
                                 if ((Math.abs(var13) != var11 || Math.abs(var15) != var11 || par2Random.nextInt(2) != 0 && var10 != 0) && 
                                     (block == null || block.canBeReplacedByLeaves(world, var12, var16, var14)))
                                 {
-                                    world.setBlock(var12, var16, var14, VetheaBlocks.firewoodLeaves, 0, 2);
+                                    VetheaGen.setBlock(world, var12, var16, var14, VetheaBlocks.firewoodLeaves, 0, 2);
                                 } 
                             }
                         }
@@ -97,13 +99,13 @@ public class WorldGenLayer2Forest extends WorldGenerator
 
                     for (var16 = 0; var16 < var6; ++var16)
                     {
-                        Block b3 = world.getBlock(par3, par4 + var16, par5);
+                        Block b3 = VetheaGen.getBlock(world, par3, par4 + var16, par5);
 
                         Block block = b3;
 
                         if (b3 == Blocks.air || block == Blocks.air || block.isLeaves(world, par3, par4 + var16, par5))
                         {
-                            world.setBlock(par3, par4 + var16, par5, VetheaBlocks.firewood, 0, 2);
+                            VetheaGen.setBlock(world, par3, par4 + var16, par5, VetheaBlocks.firewood, 0, 2);
                         }
                     } 
 

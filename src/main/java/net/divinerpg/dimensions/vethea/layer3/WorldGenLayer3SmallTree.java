@@ -1,5 +1,7 @@
 package net.divinerpg.dimensions.vethea.layer3;
 
+import net.divinerpg.dimensions.vethea.VetheaGen;
+
 import java.util.Random;
 
 import net.minecraft.block.Block;
@@ -165,7 +167,7 @@ public class WorldGenLayer3SmallTree extends WorldGenerator
                 else
                 {
                     var11[var9] = var10[var9] + var13;
-                    Block var14 = this.worldObj.getBlock(var11[0], var11[1], var11[2]);
+                    Block var14 = VetheaGen.getBlock(this.worldObj, var11[0], var11[1], var11[2]);
 
                     if (var14 != null && var14 != Blocks.leaves)
                     {
@@ -173,7 +175,7 @@ public class WorldGenLayer3SmallTree extends WorldGenerator
                     }
                     else
                     {
-                        worldObj.setBlock(var11[0], var11[1], var11[2], par6, 0, 2);
+                        VetheaGen.setBlock(worldObj, var11[0], var11[1], var11[2], par6, 0, 2);
                         ++var13;
                     }
                 }
@@ -294,7 +296,7 @@ public class WorldGenLayer3SmallTree extends WorldGenerator
                     }
                 }
 
-                worldObj.setBlock(var14[0], var14[1], var14[2], par3, var17, 2);
+                VetheaGen.setBlock(worldObj, var14[0], var14[1], var14[2], par3, var17, 2);
             }
         }
     }
@@ -423,7 +425,7 @@ public class WorldGenLayer3SmallTree extends WorldGenerator
                 var13[var5] = par1ArrayOfInteger[var5] + var14;
                 var13[var6] = MathHelper.floor_double((double)par1ArrayOfInteger[var6] + (double)var14 * var9);
                 var13[var7] = MathHelper.floor_double((double)par1ArrayOfInteger[var7] + (double)var14 * var11);
-                Block var16 = this.worldObj.getBlock(var13[0], var13[1], var13[2]);
+                Block var16 = VetheaGen.getBlock(this.worldObj, var13[0], var13[1], var13[2]);
 
                 if (var16 != null && var16 != Blocks.leaves)
                 {
@@ -443,7 +445,7 @@ public class WorldGenLayer3SmallTree extends WorldGenerator
     {
         int[] var1 = new int[] {this.basePos[0], this.basePos[1], this.basePos[2]};
         int[] var2 = new int[] {this.basePos[0], this.basePos[1] + this.heightLimit - 1, this.basePos[2]};
-        Block var3 = this.worldObj.getBlock(this.basePos[0], this.basePos[1] - 1, this.basePos[2]);
+        Block var3 = VetheaGen.getBlock(this.worldObj, this.basePos[0], this.basePos[1] - 1, this.basePos[2]);
 
         if (var3 != Block.getBlockById(2) && var3 != Block.getBlockById(3))
         {
