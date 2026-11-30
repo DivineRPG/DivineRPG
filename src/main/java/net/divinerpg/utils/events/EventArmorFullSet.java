@@ -18,14 +18,15 @@ import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.event.world.BlockEvent.HarvestDropsEvent;
 import cpw.mods.fml.common.eventhandler.SubscribeEvent;
 
+/**
+ * Full set bonuses. The worn pieces are read into local variables of each handler: they used to be shared fields of the single
+ * handler object, which the client and server threads (singleplayer) and the attacker and victim handlers (PvP) overwrote for each
+ * other, so set bonuses fired on the wrong player or not at all.
+ */
 public class EventArmorFullSet {
 
     private float                flyTemp;
 
-    private Item                 boots          = null;
-    private Item                 body           = null;
-    private Item                 legs           = null;
-    private Item                 helmet         = null;
 
     public static final String[] isImmuneToFire = new String[] { "ae", "field_70178_ae", "isImmuneToFire" };
     public static final String[] isJumping      = new String[] { "bc", "field_70703_bu", "isJumping" };
@@ -34,6 +35,7 @@ public class EventArmorFullSet {
     
     @SubscribeEvent
     public void onPlayerHurtEvent(LivingHurtEvent evt) {
+        Item boots = null, body = null, legs = null, helmet = null;
         if (evt.entity instanceof EntityPlayer) {
             EntityPlayer player = (EntityPlayer) evt.entity;
 
@@ -118,6 +120,7 @@ public class EventArmorFullSet {
 
     @SubscribeEvent
     public void onJump(LivingJumpEvent event) {
+        Item boots = null, body = null, legs = null, helmet = null;
         if (event.entityLiving instanceof EntityPlayer) {
             EntityPlayer player = (EntityPlayer) event.entityLiving;
             ItemStack stackBoots = player.inventory.armorItemInSlot(0);
@@ -166,6 +169,7 @@ public class EventArmorFullSet {
 
     @SubscribeEvent
     public void onBlockDrops(HarvestDropsEvent event) {
+        Item boots = null, body = null, legs = null, helmet = null;
     	if (event.block != null && event.block instanceof BlockMod && ((BlockMod)event.block).isTwilightOre()) {
     		if(event.harvester != null && event.harvester instanceof EntityPlayer) {
     			EntityPlayer player = event.harvester;
@@ -201,6 +205,7 @@ public class EventArmorFullSet {
 
     @SubscribeEvent
     public void onPlayerAttackEvent(LivingAttackEvent e) {
+        Item boots = null, body = null, legs = null, helmet = null;
         if (e.entity instanceof EntityPlayer) {
             EntityPlayer player = (EntityPlayer) e.entity;
 
@@ -256,6 +261,7 @@ public class EventArmorFullSet {
 
     @SubscribeEvent
     public void onLivingHurtEvent(LivingHurtEvent e) {
+        Item boots = null, body = null, legs = null, helmet = null;
         if (e.source.getEntity() != null && e.source.getEntity() instanceof EntityPlayer) {
             EntityPlayer player = (EntityPlayer) e.source.getEntity();
             
