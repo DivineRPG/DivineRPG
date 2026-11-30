@@ -127,22 +127,26 @@ public class ChunkProviderWildwood implements IChunkProvider{
 		int z;
 
 		for (int tries = 0; tries < 7; ++tries) {
-			x = var4 + this.rand.nextInt(16);
-			z = var5 + this.rand.nextInt(16);
+			// trees are placed with the +8 shift, like the other decorations: from the chunk corner their crowns reached into neighbor
+			// chunks the player already had loaded, and every such block made the client recompute sky light (stutter in Eden and Wildwood)
+			x = var4 + this.rand.nextInt(16) + 8;
+			z = var5 + this.rand.nextInt(16) + 8;
 			y = this.worldObj.getHeightValue(x, z);
 			tree1.generate(this.worldObj, this.rand, x, y, z);
 		}
 		
 		for (int tries = 0; tries < 6; ++tries) {
-			x = var4 + this.rand.nextInt(16);
-			z = var5 + this.rand.nextInt(16);
+			// +8 shift, see the note at the first tree loop
+			x = var4 + this.rand.nextInt(16) + 8;
+			z = var5 + this.rand.nextInt(16) + 8;
 			y = this.worldObj.getHeightValue(x, z);
 			tree3.generate(this.worldObj, this.rand, x, y, z);
 		}
 		
 		for (int tries = 0; tries < 5; ++tries) {
-			x = var4 + this.rand.nextInt(16);
-			z = var5 + this.rand.nextInt(16);
+			// +8 shift, see the note at the first tree loop
+			x = var4 + this.rand.nextInt(16) + 8;
+			z = var5 + this.rand.nextInt(16) + 8;
 			y = this.worldObj.getHeightValue(x, z);
 			tree4.generate(this.worldObj, this.rand, x, y, z);
 		}
@@ -154,8 +158,10 @@ public class ChunkProviderWildwood implements IChunkProvider{
 			tree2.generate(this.worldObj, this.rand, x, y, z);
 		}
 		
-		x = var4 + this.rand.nextInt(16);
-		z = var5 + this.rand.nextInt(16);
+		// +8 shift, see the note at the first tree loop
+		
+		x = var4 + this.rand.nextInt(16) + 8;
+		z = var5 + this.rand.nextInt(16) + 8;
 		y = this.worldObj.getHeightValue(x, z);
 		if(this.rand.nextInt(2) == 0)tree5.generate(this.worldObj, this.rand, x, y, z);
 

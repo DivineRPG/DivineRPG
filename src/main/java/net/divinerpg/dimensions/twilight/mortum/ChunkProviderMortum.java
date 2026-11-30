@@ -381,8 +381,10 @@ public class ChunkProviderMortum implements IChunkProvider {
         int var20;
 
         for (var18 = 0; var18 < 15; ++var18) {
-            var19 = var4 + this.hellRNG.nextInt(16);
-            var20 = var5 + this.hellRNG.nextInt(16);
+            // trees are placed with the +8 shift, like the other decorations: from the chunk corner their crowns reached into neighbor
+            // chunks the player already had loaded, and every such block made the client recompute sky light (stutter in Eden and Wildwood)
+            var19 = var4 + this.hellRNG.nextInt(16) + 8;
+            var20 = var5 + this.hellRNG.nextInt(16) + 8;
             var21 = this.hellRNG.nextInt(128);
             var17.generate(this.worldObj, this.hellRNG, var19, var21, var20);
         }
