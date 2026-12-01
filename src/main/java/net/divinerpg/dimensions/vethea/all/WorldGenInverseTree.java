@@ -1,5 +1,7 @@
 package net.divinerpg.dimensions.vethea.all;
 
+import net.divinerpg.dimensions.vethea.VetheaGen;
+
 import java.util.Random;
 
 import net.minecraft.block.Block;
@@ -46,7 +48,7 @@ public class WorldGenInverseTree extends WorldGenerator
                     {
                         if (var8 >= 0 && var8 < 256)
                         {
-                            Block b = par1World.getBlock(var10, var8, var11);
+                            Block b = VetheaGen.getBlock(par1World, var10, var8, var11);
 
                             Block block = b;
 
@@ -69,11 +71,11 @@ public class WorldGenInverseTree extends WorldGenerator
             }
             else
             {
-                Block b = par1World.getBlock(par3, par4 - 1, par5);
+                Block b = VetheaGen.getBlock(par1World, par3, par4 - 1, par5);
 
                 if ((b == Blocks.stone || b == Blocks.dirt) && par4 < 256)
                 {
-                    par1World.setBlock(par3, par4 + 1, par5, Blocks.dirt);
+                    VetheaGen.setBlock(par1World, par3, par4 + 1, par5, Blocks.dirt);
                     int var16;
 
                     for (var16 = par4 + 3 - var6; var16 >= par4 - var6; --var16)
@@ -89,12 +91,12 @@ public class WorldGenInverseTree extends WorldGenerator
                             {
                                 int var15 = var14 - par5;
 
-                                Block block = par1World.getBlock(var12, var16, var14);
+                                Block block = VetheaGen.getBlock(par1World, var12, var16, var14);
                                 
                                 if ((Math.abs(var13) != var11 || Math.abs(var15) != var11 || par2Random.nextInt(2) != 0 && var10 != 0) && 
                                     (block == null || block.canBeReplacedByLeaves(par1World, var12, var16, var14)))
                                 {
-                                    par1World.setBlock(var12, var16, var14, Blocks.leaves);
+                                    VetheaGen.setBlock(par1World, var12, var16, var14, Blocks.leaves);
                                 }
                             }
                         }
@@ -102,13 +104,13 @@ public class WorldGenInverseTree extends WorldGenerator
 
                     for (var16 = 0; var16 < var6; ++var16)
                     {
-                        Block bl = par1World.getBlock(par3, par4 + var16, par5);
+                        Block bl = VetheaGen.getBlock(par1World, par3, par4 + var16, par5);
 
                         Block block = bl;
 
                         if (bl == null || block == null || block.isLeaves(par1World, par3, par4 + var16, par5))
                         {
-                            par1World.setBlock(par3, par4 - var16, par5, Blocks.log);
+                            VetheaGen.setBlock(par1World, par3, par4 - var16, par5, Blocks.log);
                         }
                     }
 

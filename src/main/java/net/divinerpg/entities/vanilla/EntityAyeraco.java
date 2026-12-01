@@ -253,4 +253,13 @@ public class EntityAyeraco extends EntityDivineRPGBoss {
 	public IChatComponent chat() {
 		return null;
 	}
+
+	/**
+	 * The ID of a pack sibling for saving. A sibling may be missing (right after a chunk load, a lone dragon, one summoned by a command):
+	 * writing its ID then threw a NullPointerException in the chunk save (crash or chunk loss; with Morph also on the kill). An empty
+	 * ID matches no entity on load, so the reference stays empty, as without it.
+	 */
+	protected static String siblingId(Entity sibling) {
+		return (sibling == null ? new java.util.UUID(0L, 0L) : sibling.getPersistentID()).toString();
+	}
 }

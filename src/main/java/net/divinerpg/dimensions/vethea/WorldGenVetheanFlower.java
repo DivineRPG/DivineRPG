@@ -18,13 +18,13 @@ public class WorldGenVetheanFlower extends WorldGenerator {
 	
 	@Override
 	public boolean generate(World w, Random r, int x, int y, int z) {
-		if(w.getBlock(x, y - 1, z) == VetheaBlocks.dreamGrass){
+		if(VetheaGen.getBlock(w, x, y - 1, z) == VetheaBlocks.dreamGrass){
 			for (int l = 0; l < 30; ++l) {
 	            int i = x + r.nextInt(8) - r.nextInt(8);
 	            int j = y + r.nextInt(4) - r.nextInt(4);
 	            int k = z + r.nextInt(8) - r.nextInt(8);
-	            if(w.isAirBlock(i, j, k) && j < 200 && flower.canBlockStay(w, i, j, k)) {
-	                w.setBlock(i, j, k, flower);
+	            if(VetheaGen.isAirBlock(w, i, j, k) && j < 200 && flower.canBlockStay(w, i, j, k)) {
+	                VetheaGen.setBlock(w, i, j, k, flower);
 	            }
 	        }
 		}

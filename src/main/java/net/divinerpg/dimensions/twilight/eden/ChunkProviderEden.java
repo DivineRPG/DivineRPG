@@ -392,8 +392,10 @@ public class ChunkProviderEden implements IChunkProvider{
 		int var20;
 
 		for (var18 = 0; var18 < 7; ++var18) {
-			var19 = var4 + this.rand.nextInt(16);
-			var20 = var5 + this.rand.nextInt(16);
+			// trees are placed with the +8 shift, like the other decorations: from the chunk corner their crowns reached into neighbor
+			// chunks the player already had loaded, and every such block made the client recompute sky light (stutter in Eden and Wildwood)
+			var19 = var4 + this.rand.nextInt(16) + 8;
+			var20 = var5 + this.rand.nextInt(16) + 8;
 			var21 = this.worldObj.getHeightValue(var19, var20);
 			var17.generate(this.worldObj, this.rand, var19, var21, var20);
 		}

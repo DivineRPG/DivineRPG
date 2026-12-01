@@ -1,5 +1,7 @@
 package net.divinerpg.dimensions.vethea.all;
 
+import net.divinerpg.dimensions.vethea.VetheaGen;
+
 import java.util.Random;
 
 import net.divinerpg.utils.blocks.VetheaBlocks;
@@ -28,8 +30,8 @@ public class WorldGenConeDown extends WorldGenerator {
 		for (int i = 0; i < radius*4; i++) {
 			for (float j = 0; j < 2*Math.PI*i; j += 0.5)
 			{
-				par1World.setBlock((int)Math.floor(x + Math.sin(j) * i), y, (int)Math.floor(z + Math.cos(j) * i), block);
-				par1World.setBlock((int)Math.floor(x + Math.sin(j) * i), y-1, (int)Math.floor(z + Math.cos(j) * i), VetheaBlocks.dreamGrass);
+				VetheaGen.setBlock(par1World, (int)Math.floor(x + Math.sin(j) * i), y, (int)Math.floor(z + Math.cos(j) * i), block);
+				VetheaGen.setBlock(par1World, (int)Math.floor(x + Math.sin(j) * i), y-1, (int)Math.floor(z + Math.cos(j) * i), VetheaBlocks.dreamGrass);
 			}
 		}
 	}

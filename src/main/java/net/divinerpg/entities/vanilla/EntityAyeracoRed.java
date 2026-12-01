@@ -115,9 +115,9 @@ public class EntityAyeracoRed extends EntityAyeraco {
     public void writeToNBT(NBTTagCompound tag) {
         super.writeToNBT(tag);
 
-        tag.setString("greenUUID", aGreen.getPersistentID().toString());
-        tag.setString("blueUUID", aBlue.getPersistentID().toString());
-        tag.setString("yellowUUID", aYellow.getPersistentID().toString());
-        tag.setString("purpleUUID", aPurple.getPersistentID().toString());
+        tag.setString("greenUUID", siblingId(aGreen));
+        tag.setString("blueUUID", siblingId(aBlue));
+        tag.setString("yellowUUID", siblingId(aYellow));
+        tag.setString("purpleUUID", siblingId(aPurple));
     }
 }

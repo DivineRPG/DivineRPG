@@ -215,14 +215,14 @@ public class ChunkProviderVethea implements IChunkProvider {
 					var12 = var4 + this.rand.nextInt(16) + 8;
 					var13 = 65;
 					var14 = var5 + this.rand.nextInt(16) + 8;
-					if(worldObj.getBlock(var12, var13, var14) == Blocks.air)(pyramids.get(this.rand.nextInt(2))).generate(this.worldObj, this.rand, var12, var13, var14);//Add the mobs
+					if(VetheaGen.getBlock(worldObj, var12, var13, var14) == Blocks.air)(pyramids.get(this.rand.nextInt(2))).generate(this.worldObj, this.rand, var12, var13, var14);//Add the mobs
 				}
 
 				if (this.rand.nextInt(250) == 0 && (ConfigurationHelper.generateHive)) {
 					var12 = var4 + this.rand.nextInt(16) + 8;
 					var13 = 65;
 					var14 = var5 + this.rand.nextInt(16) + 8;
-					if(worldObj.getBlock(var12, var13, var14) == Blocks.air)(hivenest.get(this.rand.nextInt(1))).generate(this.worldObj, this.rand, var12, var13, var14);//Add the mobs
+					if(VetheaGen.getBlock(worldObj, var12, var13, var14) == Blocks.air)(hivenest.get(this.rand.nextInt(1))).generate(this.worldObj, this.rand, var12, var13, var14);//Add the mobs
 				}
 				
 				for (int i = 0; i < 3; i++) {
@@ -339,7 +339,7 @@ public class ChunkProviderVethea implements IChunkProvider {
 					var12 = var4 + this.rand.nextInt(16) + 8;
 					var13 = 19 + 196;
 					var14 = var5 + this.rand.nextInt(16) + 8;  
-					while(!this.worldObj.isAirBlock(var12, var13, var14)) {
+					while(!VetheaGen.isAirBlock(this.worldObj, var12, var13, var14)) {
 						var13++;
 					}
 					(new Layer4MassiveTree(false)).generate(this.worldObj, this.rand, var12, var13, var14);
