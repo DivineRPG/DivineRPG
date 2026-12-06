@@ -27,15 +27,14 @@ public class Payloads {
                 context.player().level().getBlockEntity(payload.pos(), BlockEntityRegistry.ROBBIN_NEST.get()).ifPresent((block) ->
                         context.reply(new ItemContentChanged(payload.pos(), block.getItem().getItem().getDescriptionId()))
                 )));
-        //TODO - rifts
-//        registrar.playToClient(RiftVariant.TYPE, RiftVariant.STREAM_CODEC, (payload, context) -> context.enqueueWork(() ->
-//                context.player().level().getBlockEntity(payload.pos(), BlockEntityRegistry.RIFT.get()).ifPresent((block) ->
-//                        block.variant = payload.variant()
-//                )));
-//        registrar.playToServer(RequestRiftVariant.TYPE, RequestRiftVariant.STREAM_CODEC, (payload, context) -> context.enqueueWork(() ->
-//                context.player().level().getBlockEntity(payload.pos(), BlockEntityRegistry.RIFT.get()).ifPresent((block) ->
-//                        context.reply(new RiftVariant(payload.pos(), block.variant))
-//                )));
+        registrar.playToClient(RiftVariant.TYPE, RiftVariant.STREAM_CODEC, (payload, context) -> context.enqueueWork(() ->
+                context.player().level().getBlockEntity(payload.pos(), BlockEntityRegistry.RIFT.get()).ifPresent((block) ->
+                        block.variant = payload.variant()
+                )));
+        registrar.playToServer(RequestRiftVariant.TYPE, RequestRiftVariant.STREAM_CODEC, (payload, context) -> context.enqueueWork(() ->
+                context.player().level().getBlockEntity(payload.pos(), BlockEntityRegistry.RIFT.get()).ifPresent((block) ->
+                        context.reply(new RiftVariant(payload.pos(), block.variant))
+                )));
         registrar.playToClient(AccurateSetMotionPacket.TYPE, AccurateSetMotionPacket.STREAM_CODEC, (payload, context) -> context.player().level().getEntity(payload.id()).setDeltaMovement(payload.motion()));
         registrar.playToClient(Weather.TYPE, Weather.STREAM_CODEC, (payload, context) -> Utils.ICEIKA_WEATHER = payload.weatherType());
         AttachmentRegistry.registerPayloads(registrar);

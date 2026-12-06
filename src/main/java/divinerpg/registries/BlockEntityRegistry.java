@@ -6,6 +6,8 @@ import divinerpg.block_entities.chest.*;
 import divinerpg.block_entities.furnace.*;
 import divinerpg.client.renders.block_entities.*;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
+import net.minecraft.client.renderer.blockentity.HangingSignRenderer;
+import net.minecraft.client.renderer.blockentity.StandingSignRenderer;
 import net.minecraft.world.level.block.entity.*;
 import net.neoforged.neoforge.registries.DeferredHolder;
 
@@ -45,6 +47,42 @@ public class BlockEntityRegistry {
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<RiftBlockEntity>> RIFT = register("rift", () -> new BlockEntityType<>(RiftBlockEntity::new, BlockRegistry.edenRift.get(), BlockRegistry.wildwoodRift.get(), BlockRegistry.apalachiaRift.get(), BlockRegistry.skythernRift.get(), BlockRegistry.mortumRift.get(), BlockRegistry.overworldRift.get()));
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<TerranGhostBlockEntity>> TERRAN_GHOST = register("terran_ghost", () -> new BlockEntityType<>(TerranGhostBlockEntity::new, BlockRegistry.terranGhostBlock.get()));
 
+
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ModSignBlockEntity>> SIGN = register("sign", () ->
+            new BlockEntityType<>(
+                    ModSignBlockEntity::new,
+                    BlockRegistry.divine.sign().get(), BlockRegistry.divine.wallSign().get(),
+                    BlockRegistry.shiverspine.sign().get(), BlockRegistry.shiverspine.wallSign().get(),
+                    BlockRegistry.auroraoak.sign().get(), BlockRegistry.auroraoak.wallSign().get(),
+                    BlockRegistry.cozybark.sign().get(), BlockRegistry.cozybark.wallSign().get(),
+                    BlockRegistry.streamleaf.sign().get(), BlockRegistry.streamleaf.wallSign().get(),
+                    BlockRegistry.eucalyptus.sign().get(), BlockRegistry.eucalyptus.wallSign().get(),
+                    BlockRegistry.eden.sign().get(), BlockRegistry.eden.wallSign().get(),
+                    BlockRegistry.crimseeker.sign().get(), BlockRegistry.crimseeker.wallSign().get(),
+                    BlockRegistry.wildwood.sign().get(), BlockRegistry.wildwood.wallSign().get(),
+                    BlockRegistry.apalachia.sign().get(), BlockRegistry.apalachia.wallSign().get(),
+                    BlockRegistry.skythern.sign().get(), BlockRegistry.skythern.wallSign().get(),
+                    BlockRegistry.mortum.sign().get(), BlockRegistry.mortum.wallSign().get()
+            )
+    );
+
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ModHangingSignBlockEntity>> HANGING_SIGN = register("hanging_sign", () ->
+            new BlockEntityType<>(
+                    ModHangingSignBlockEntity::new,
+                    BlockRegistry.divine.hangingSign().get(), BlockRegistry.divine.wallHangingSign().get(),
+                    BlockRegistry.shiverspine.hangingSign().get(), BlockRegistry.shiverspine.wallHangingSign().get(),
+                    BlockRegistry.auroraoak.hangingSign().get(), BlockRegistry.auroraoak.wallHangingSign().get(),
+                    BlockRegistry.cozybark.hangingSign().get(), BlockRegistry.cozybark.wallHangingSign().get(),
+                    BlockRegistry.streamleaf.hangingSign().get(), BlockRegistry.streamleaf.wallHangingSign().get(),
+                    BlockRegistry.eucalyptus.hangingSign().get(), BlockRegistry.eucalyptus.wallHangingSign().get(),
+                    BlockRegistry.eden.hangingSign().get(), BlockRegistry.eden.wallHangingSign().get(),
+                    BlockRegistry.crimseeker.hangingSign().get(), BlockRegistry.crimseeker.wallHangingSign().get(),
+                    BlockRegistry.wildwood.hangingSign().get(), BlockRegistry.wildwood.wallHangingSign().get(),
+                    BlockRegistry.apalachia.hangingSign().get(), BlockRegistry.apalachia.wallHangingSign().get(),
+                    BlockRegistry.skythern.hangingSign().get(), BlockRegistry.skythern.wallHangingSign().get(),
+                    BlockRegistry.mortum.hangingSign().get(), BlockRegistry.mortum.wallHangingSign().get()
+            )
+    );
     static <T extends BlockEntity> DeferredHolder<BlockEntityType<?>, BlockEntityType<T>> register(String registryName, Supplier<BlockEntityType<T>> tile) {
         return DivineRegistries.BLOCK_ENTITIES.register(registryName, tile);
     }
@@ -56,8 +94,8 @@ public class BlockEntityRegistry {
         BlockEntityRenderers.register(ARCANIUM_EXTRACTOR.get(), RenderArcaniumExtractor::new);
         BlockEntityRenderers.register(DEMON_FURNACE.get(), RenderDemonFurnace::new);
 //        //Signs
-//        BlockEntityRenderers.register(DIVINE_SIGN.get(), SignRenderer::new);
-//        BlockEntityRenderers.register(DIVINE_HANGING_SIGN.get(), HangingSignRenderer::new);
+        BlockEntityRenderers.register(SIGN.get(), StandingSignRenderer::new);
+        BlockEntityRenderers.register(HANGING_SIGN.get(), HangingSignRenderer::new);
         //Chests
         BlockEntityRenderers.register(BONE_CHEST.get(), RenderBoneChest::new);
 //        BlockEntityRenderers.register(ROBBIN_NEST.get(), RenderRobbinNest::new);
