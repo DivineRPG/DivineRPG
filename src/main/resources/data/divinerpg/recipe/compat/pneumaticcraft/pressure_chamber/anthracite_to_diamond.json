@@ -2,7 +2,7 @@
   "type": "pneumaticcraft:pressure_chamber",
   "inputs": [
     {
-      "tag": "divinerpg:storage_blocks/anthracite",
+      "tag": "divinerpg:storage_blocks/irreversible/anthracite",
       "count": 24
     }
   ],

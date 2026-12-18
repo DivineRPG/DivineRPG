@@ -4,7 +4,7 @@
   "group": "stone_lamps",
   "ingredients": [
     {
-      "tag": "c:storage_blocks/glowstone"
+      "tag": "divinerpg:storage_blocks/irreversible/glowstone"
     },
     {
       "tag": "divinerpg:gems/molten"

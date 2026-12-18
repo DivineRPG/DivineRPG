@@ -10,6 +10,7 @@ public class BlockSetTypesList {
     public static final BlockSetType
         ARCANA = BlockSetType.register(arcanaBlockSetType("arcana")),
         STEEL = BlockSetType.register(steelBlockSetType("steel")),
+        CUT_OXDRITE = BlockSetType.register(cutOxdriteSetType("cut_oxdrite")),
         DIVINE = BlockSetType.register(cherryWoodSetType("divine")),
         SHIVERSPINE = BlockSetType.register(regularWoodSetType("shiverspine")),
         AURORAOAK = BlockSetType.register(cherryWoodSetType("auroraoak")),
@@ -45,5 +46,9 @@ public class BlockSetTypesList {
     //Stone interaction, but Iron sounds set
     private static BlockSetType steelBlockSetType(String name) {
         return baseBlockSetType(name, true, true, false, BlockSetType.PressurePlateSensitivity.EVERYTHING, SoundType.METAL, SoundEvents.IRON_DOOR_CLOSE, SoundEvents.IRON_DOOR_OPEN, SoundEvents.IRON_TRAPDOOR_CLOSE, SoundEvents.IRON_TRAPDOOR_OPEN, SoundEvents.METAL_PRESSURE_PLATE_CLICK_OFF, SoundEvents.METAL_PRESSURE_PLATE_CLICK_ON, SoundEvents.STONE_BUTTON_CLICK_OFF, SoundEvents.STONE_BUTTON_CLICK_ON);
+    }
+    //Copper interaction, but with Copper Grate breaking sounds set
+    private static BlockSetType cutOxdriteSetType(String name) {
+        return baseBlockSetType(name, true, true, false, BlockSetType.PressurePlateSensitivity.EVERYTHING, SoundType.COPPER_GRATE, SoundEvents.COPPER_DOOR_CLOSE, SoundEvents.COPPER_DOOR_OPEN, SoundEvents.COPPER_TRAPDOOR_CLOSE, SoundEvents.COPPER_TRAPDOOR_OPEN, SoundEvents.METAL_PRESSURE_PLATE_CLICK_OFF, SoundEvents.METAL_PRESSURE_PLATE_CLICK_ON, SoundEvents.STONE_BUTTON_CLICK_OFF, SoundEvents.STONE_BUTTON_CLICK_ON);
     }
 }

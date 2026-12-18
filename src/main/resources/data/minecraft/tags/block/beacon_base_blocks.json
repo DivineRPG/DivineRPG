@@ -8,10 +8,10 @@
     "#divinerpg:storage_blocks/torridite",
     "#divinerpg:storage_blocks/oxdrite",
     "#divinerpg:storage_blocks/arcanium",
-    "#divinerpg:storage_blocks/eden",
-    "#divinerpg:storage_blocks/wildwood",
-    "#divinerpg:storage_blocks/apalachia",
-    "#divinerpg:storage_blocks/skythern",
-    "#divinerpg:storage_blocks/mortum"
+    "#divinerpg:storage_blocks/irreversible/eden",
+    "#divinerpg:storage_blocks/irreversible/wildwood",
+    "#divinerpg:storage_blocks/irreversible/apalachia",
+    "#divinerpg:storage_blocks/irreversible/skythern",
+    "#divinerpg:storage_blocks/irreversible/mortum"
   ]
 }

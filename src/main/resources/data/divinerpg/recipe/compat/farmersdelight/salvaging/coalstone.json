@@ -2,7 +2,7 @@
   "type": "farmersdelight:cutting",
   "ingredients": [
     {
-      "tag": "divinerpg:storage_blocks/anthracite"
+      "tag": "divinerpg:storage_blocks/irreversible/anthracite"
     }
   ],
   "result": [

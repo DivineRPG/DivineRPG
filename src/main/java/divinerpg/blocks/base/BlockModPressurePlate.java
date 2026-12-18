@@ -10,6 +10,6 @@ public class BlockModPressurePlate extends PressurePlateBlock {
         super(type, Properties.ofFullCopy(Blocks.OAK_PRESSURE_PLATE).mapColor(base.get().defaultMapColor()));
     }
     public BlockModPressurePlate(Block copy, MapColor color, BlockSetType type) {
-        super(type, Properties.ofFullCopy(copy).mapColor(color).requiresCorrectToolForDrops());
+        super(type, Properties.ofFullCopy(copy).mapColor(color));
     }
 }

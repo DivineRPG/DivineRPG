@@ -1,7 +1,7 @@
 {
   "type": "immersiveengineering:crusher",
   "input": {
-    "tag": "divinerpg:storage_blocks/anthracite"
+    "tag": "divinerpg:storage_blocks/irreversible/anthracite"
   },
   "energy": 4800,
   "result": {

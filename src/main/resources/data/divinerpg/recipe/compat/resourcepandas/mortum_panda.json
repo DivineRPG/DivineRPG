@@ -3,7 +3,7 @@
   "name": "Mortum",
   "hexColor": "#6f6d78",
   "ingredient": {
-    "tag": "divinerpg:storage_blocks/mortum"
+    "tag": "divinerpg:storage_blocks/irreversible/mortum"
   },
   "result": {
     "id": "divinerpg:mortum_fragments"

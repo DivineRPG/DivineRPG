@@ -3,7 +3,7 @@
   "name": "Wildwood",
   "hexColor": "#16a7e5",
   "ingredient": {
-    "tag": "divinerpg:storage_blocks/wildwood"
+    "tag": "divinerpg:storage_blocks/irreversible/wildwood"
   },
   "result": {
     "id": "divinerpg:wildwood_fragments"

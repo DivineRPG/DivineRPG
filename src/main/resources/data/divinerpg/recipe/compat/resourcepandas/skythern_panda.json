@@ -3,7 +3,7 @@
   "name": "Skythern",
   "hexColor": "#aea6b9",
   "ingredient": {
-    "tag": "divinerpg:storage_blocks/skythern"
+    "tag": "divinerpg:storage_blocks/irreversible/skythern"
   },
   "result": {
     "id": "divinerpg:skythern_fragments"

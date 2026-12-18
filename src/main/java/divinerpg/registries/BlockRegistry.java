@@ -76,7 +76,7 @@ public class BlockRegistry {
 
     //Gravel
     frozenGravel = registerBlock("frozen_gravel", FrozenGravel::new),
-    rakedFrozenGravel = registerBlockSupplementariesRakedGravel("raked_frozen_gravel", ModList.get().isLoaded("supplementaries") ? RakedFrozenGravel::new : null),
+    rakedFrozenGravel = registerBlockSupplementaries("raked_frozen_gravel", ModList.get().isLoaded("supplementaries") ? RakedFrozenGravel::new : null),
 
     //Sand
     arcaniteSand = registerBlock("arcanite_sand", () -> new ColoredFallingBlock(new ColorRGBA(7911916), Properties.ofFullCopy(Blocks.SAND).mapColor(COLOR_LIGHT_BLUE))),
@@ -563,8 +563,8 @@ public class BlockRegistry {
     bloodgemMinibricks = registerBlock("bloodgem_minibricks", () -> new BlockMod(CRIMSON_STEM, 2, 6, SoundType.NETHER_BRICKS, NoteBlockInstrument.BASEDRUM)),
 
     //Iceika Bricks & Other Blocks
-    frozenGravelBricks = registerBlockSupplementariesGravelBricks("frozen_gravel_bricks", ModList.get().isLoaded("supplementaries") ? FrozenGravelBricks::new : null),
-    suspiciousFrozenGravelBricks = registerBlockSupplementariesGravelBricks("suspicious_frozen_gravel_bricks", ModList.get().isLoaded("supplementaries") ? SuspiciousFrozenGravelBricks::new : null),
+    frozenGravelBricks = registerBlockSupplementaries("frozen_gravel_bricks", ModList.get().isLoaded("supplementaries") ? FrozenGravelBricks::new : null),
+    suspiciousFrozenGravelBricks = registerBlockSupplementaries("suspicious_frozen_gravel_bricks", ModList.get().isLoaded("supplementaries") ? SuspiciousFrozenGravelBricks::new : null),
     frozenBricks = registerBlock("frozen_bricks", () -> new BlockMod(GLOW_LICHEN)),
     frozenBrickStairs = registerBlock("frozen_brick_stairs", () -> new BlockModStairs(frozenBricks.get())),
     frozenBrickSlab = registerBlock("frozen_brick_slab", () -> new BlockModSlab(frozenBricks.get())),
@@ -598,8 +598,8 @@ public class BlockRegistry {
     cutOxdriteStairs = registerBlock("cut_oxdrite_stairs", () -> new BlockModStairs(cutOxdrite.get())),
     cutOxdriteSlab = registerBlock("cut_oxdrite_slab", () -> new BlockModSlab(cutOxdrite.get())),
     cutOxdriteWall = registerBlock("cut_oxdrite_wall", () -> new BlockModWall(cutOxdrite.get())),
-    cutOxdritePressurePlate = registerBlock("cut_oxdrite_pressure_plate", () -> new BlockModPressurePlate(Blocks.STONE_PRESSURE_PLATE, COLOR_BROWN, BlockSetType.IRON)),
-    cutOxdriteButton = registerBlock("cut_oxdrite_button", BlockModButton::new),
+    cutOxdritePressurePlate = registerBlock("cut_oxdrite_pressure_plate", () -> new BlockModPressurePlate(Blocks.STONE_PRESSURE_PLATE, COLOR_BROWN, BlockSetTypesList.CUT_OXDRITE)),
+    cutOxdriteButton = registerBlock("cut_oxdrite_button", () -> new BlockModButton(BlockSetTypesList.CUT_OXDRITE, 25)),
 
     //Arcana Bricks & Other Blocks
     arcaniteTiles = registerBlock("arcanite_tiles", () -> new BlockMod(COLOR_CYAN)),
@@ -1171,18 +1171,12 @@ public class BlockRegistry {
             return registeredBlock;
         } return null;
     }
-    private static <T extends Block> DeferredBlock<T> registerBlockSupplementaries(String registryName, Supplier<T> block, boolean isEnabled) {
-        DeferredBlock<T> registeredBlock = BLOCKS.register(registryName, block);
-        if(isEnabled) CreativeTabRegistry.blocks.add(registeredBlock);
-        BLOCK_ITEMS.register(registryName, () -> new BlockItem(registeredBlock.get(), new Item.Properties()));
-        return registeredBlock;
-    }
-    private static DeferredBlock<Block> registerBlockSupplementariesRakedGravel(String registryName, Supplier<Block> block) {
-        if(ModList.get().isLoaded("supplementaries")) return registerBlockSupplementaries(registryName, block, SupplementariesLoader.rakedGravelEnabled());
-        return null;
-    }
-    private static DeferredBlock<Block> registerBlockSupplementariesGravelBricks(String registryName, Supplier<Block> block) {
-        if(ModList.get().isLoaded("supplementaries")) return registerBlockSupplementaries(registryName, block, SupplementariesLoader.gravelBricksEnabled());
-        return null;
+    private static <T extends Block> DeferredBlock<T> registerBlockSupplementaries(String registryName, Supplier<T> block) {
+        if(ModList.get().isLoaded("supplementaries")) {
+            DeferredBlock<T> registeredBlock = BLOCKS.register(registryName, block);
+            CreativeTabRegistry.blocks.add(registeredBlock);
+            BLOCK_ITEMS.register(registryName, () -> new BlockItem(registeredBlock.get(), new Item.Properties()));
+            return registeredBlock;
+        } return null;
     }
 }

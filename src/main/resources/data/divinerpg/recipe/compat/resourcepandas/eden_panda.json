@@ -3,7 +3,7 @@
   "name": "Eden",
   "hexColor": "#ea621b",
   "ingredient": {
-    "tag": "divinerpg:storage_blocks/eden"
+    "tag": "divinerpg:storage_blocks/irreversible/eden"
   },
   "result": {
     "id": "divinerpg:eden_fragments"

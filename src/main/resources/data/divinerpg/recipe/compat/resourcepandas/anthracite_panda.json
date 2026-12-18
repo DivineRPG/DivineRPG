@@ -3,7 +3,7 @@
   "name": "Anthracite",
   "hexColor": "#323336",
   "ingredient": {
-    "tag": "divinerpg:storage_blocks/anthracite"
+    "tag": "divinerpg:storage_blocks/irreversible/anthracite"
   },
   "result": {
     "id": "divinerpg:anthracite"

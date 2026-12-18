@@ -3,7 +3,7 @@
   "name": "Apalachia",
   "hexColor": "#cb39d6",
   "ingredient": {
-    "tag": "divinerpg:storage_blocks/apalachia"
+    "tag": "divinerpg:storage_blocks/irreversible/apalachia"
   },
   "result": {
     "id": "divinerpg:apalachia_fragments"

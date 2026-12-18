@@ -10,19 +10,9 @@
     "#divinerpg:storage_blocks/bloodgem",
     "#divinerpg:storage_blocks/raw_torridite",
     "#divinerpg:storage_blocks/torridite",
-    "#divinerpg:storage_blocks/olivine",
-    "#divinerpg:storage_blocks/steel",
-    "#divinerpg:storage_blocks/anthracite",
     "#divinerpg:storage_blocks/raw_oxdrite",
     "#divinerpg:storage_blocks/oxdrite",
-    "#divinerpg:storage_blocks/arcanic_sand",
-    "#divinerpg:storage_blocks/arcanium_rich_sand",
     "#divinerpg:storage_blocks/raw_arcanium",
-    "#divinerpg:storage_blocks/arcanium",
-    "#divinerpg:storage_blocks/eden",
-    "#divinerpg:storage_blocks/wildwood",
-    "#divinerpg:storage_blocks/apalachia",
-    "#divinerpg:storage_blocks/skythern",
-    "#divinerpg:storage_blocks/mortum"
+    "#divinerpg:storage_blocks/arcanium"
   ]
 }
