@@ -70,7 +70,7 @@ public class ModAdvancementProvider extends AdvancementSubProvider {
             endKillDragon = Advancement.Builder.advancement().build(withDefaultNamespace("end/kill_dragon")),
             endElytra = Advancement.Builder.advancement().build(withDefaultNamespace("end/elytra")),
         // ADVENTURE
-            badIdea = hiddenTask(adventureRoot, "adventure/bad_idea", SKELETON_SKULL, b -> b.addCriterion("open_tomb_chest", LootTableTrigger.TriggerInstance.lootTableUsed(lootTables.getOrThrow(ANCIENT_TOMB)))),
+            badIdea = baseBuilder(adventureRoot, "adventure/bad_idea", SKELETON_SKULL, TASK, true, false, true, b -> b.addCriterion("open_tomb_chest", LootTableTrigger.TriggerInstance.lootTableUsed(lootTables.getOrThrow(ANCIENT_TOMB)))),
             eyeOfEvil = taskImpossible(adventureRoot, "adventure/eye_of_evil", rupee_ingot.get(), "look_into_the_eye"),
             feedingOnTheFish = taskKill(adventureRoot, "adventure/feeding_on_the_fish", shark_fin.get(), "kill_shark", SHARK.get(), entities),
             thickOfIt = baseBuilder(adventureRoot, "adventure/thick_of_it", BONE, CHALLENGE, true, false, true, b -> b.addCriterion("betrayal", KilledTrigger.TriggerInstance.playerKilledEntity(EntityPredicate.Builder.entity().of(entities, WOLF)))), // TODO: it has to be a tamed wolf; preferably one of the player's

@@ -17,7 +17,6 @@
     "icon": {
       "id": "minecraft:skeleton_skull"
     },
-    "show_toast": false,
     "title": {
       "translate": "advancement.divinerpg.adventure.bad_idea"
     }
