@@ -107,7 +107,7 @@ public class ModDimensionProvider {
 
         Holder<NoiseGeneratorSettings> arcanaNoise = context.lookup(Registries.NOISE_SETTINGS).getOrThrow(ResourceKey.create(Registries.NOISE_SETTINGS, Identifier.fromNamespaceAndPath(MODID, "arcana")));
         MultiNoiseBiomeSource arcanaBiomeSource = MultiNoiseBiomeSource.createFromList(new Climate.ParameterList<>(List.of(
-                Pair.of(Climate.parameters(Climate.Parameter.point(1.0F), Climate.Parameter.point(0.0F), Climate.Parameter.point(0.0F), Climate.Parameter.point(0.0F), Climate.Parameter.point(0.304F), Climate.Parameter.point(0.0F), 0.0F), biomes.getOrThrow(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath(MODID, "arcana/baron_highlands")))),
+                Pair.of(Climate.parameters(Climate.Parameter.point(1.0F), Climate.Parameter.point(0.0F), Climate.Parameter.point(0.0F), Climate.Parameter.point(0.0F), Climate.Parameter.point(0.304F), Climate.Parameter.point(0.0F), 0.0F), biomes.getOrThrow(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath(MODID, "arcana/barren_highlands")))),
                 Pair.of(Climate.parameters(Climate.Parameter.point(1.0F), Climate.Parameter.point(0.0F), Climate.Parameter.point(0.0F), Climate.Parameter.point(0.0F), Climate.Parameter.point(0.3F), Climate.Parameter.point(0.0F), 0.0F), biomes.getOrThrow(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath(MODID, "arcana/dune_valley"))))
         )));
         NoiseBasedChunkGenerator arcanaNoiseGenerator = new NoiseBasedChunkGenerator(arcanaBiomeSource, arcanaNoise);

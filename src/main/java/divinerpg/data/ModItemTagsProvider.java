@@ -299,7 +299,7 @@ public class ModItemTagsProvider extends BlockTagCopyingItemTagProvider {
         tag(CLAWS_CRAB).add(crab_claw.key());
         tag(CLAWS).addTag(CLAWS_CRAB);
         tag(commonTag("claws/crab")).addTag(CLAWS_CRAB);
-        tag(commonTag("claws")).addTag(CLAWS_CRAB);
+        tag(commonTag("claws")).addTag(CLAWS);
 
         tag(SKULLS_LIOPLEURODON).add(liopleurodon_skull.key());
         tag(SKINS_KRAKEN).add(kraken_skin.key());
@@ -315,9 +315,9 @@ public class ModItemTagsProvider extends BlockTagCopyingItemTagProvider {
         tag(RODS_AQUATIC_BLAZE).add(aquatic_blaze_rod.key());
         tag(Tags.Items.RODS).addTag(RODS_AQUATIC_BLAZE);
 
-        tag(CLOCKS).add(toKey(Items.CLOCK), frozen_clock.key(), moon_clock.key(), mysterious_clock.key());
+        tag(CLOCKS).add(toKey(Items.CLOCK), frozen_clock.key(), mysterious_clock.key(), moon_clock.key());
         tag(CLOCKS_NO_MYSTERIOUS).addTag(CLOCKS).remove(mysterious_clock.key());
-        tag(DIAMOND_NO_CHUNKS).addTag(Tags.Items.GEMS_DIAMOND).remove(CHUNKS_DIAMOND_GRAY, CHUNKS_DIAMOND_RED, CHUNKS_DIAMOND_YELLOW, CHUNKS_DIAMOND_GREEN, CHUNKS_DIAMOND_BLUE);
+        tag(DIAMOND_NO_CHUNKS).addTag(Tags.Items.GEMS_DIAMOND).remove(CHUNKS_DIAMOND);
         tag(Tags.Items.SLIME_BALLS).add(aqua_ball.key());
         tag(SLIME_BALLS_NO_AQUA).addTag(Tags.Items.SLIME_BALLS).remove(aqua_ball.key());
         tag(SANDS_NO_RICH).addTag(Tags.BlockItems.SANDS.item()).remove(toKey(arcaniumRichSand.asItem()));

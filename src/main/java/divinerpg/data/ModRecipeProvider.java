@@ -146,7 +146,7 @@ public class ModRecipeProvider extends RecipeProvider {
         smokingSet(List.of(raw_seng_meat), seng_steak, .35F);
         smokingSet(List.of(raw_empowered_meat), empowered_meat, .35F);
         // CAMPFIRE COOKING
-        campfireCooking(List.of(frozen_clock), Items.CLOCK, .1F, 240);
+        campfireCooking(List.of(frozen_clock), Items.CLOCK, 240);
         // SMITHING
         // Aquatic coating
         smithing(aquatic_coating_template, List.of(AQUASTRIVE_BOOTS), SKINS_KRAKEN, KRAKEN_BOOTS);
@@ -535,7 +535,7 @@ public class ModRecipeProvider extends RecipeProvider {
     protected void smokingSet(List<Object> inputs, RecipeCategory category, ItemLike result, float experience, int cookingTime, ICondition... conditions) {
         cooking(SmokingRecipe::new, inputs, category, result, experience, cookingTime, getItemName(result) + "_from_smoking", conditions);
         cooking(SmeltingRecipe::new, inputs, category, result, experience, cookingTime * 2, getSmeltingRecipeName(result), conditions);
-        cooking(CampfireCookingRecipe::new, inputs, category, result, experience, cookingTime * 6, getItemName(result) + "_from_campfire_cooking", conditions);
+        cooking(CampfireCookingRecipe::new, inputs, category, result, 0, cookingTime * 6, getItemName(result) + "_from_campfire_cooking", conditions);
     }
     // Custom cooking time
     protected void smokingSet(List<Object> inputs, ItemLike result, float experience, int cookingTime, ICondition... conditions) {
@@ -560,16 +560,16 @@ public class ModRecipeProvider extends RecipeProvider {
     }
     // CAMPFIRE COOKING
     // Fully custom
-    protected void campfireCooking(List<Object> inputs, RecipeCategory category, ItemLike result, float experience, int cookingTime, ICondition... conditions) {
-        cooking(CampfireCookingRecipe::new, inputs, category, result, experience, cookingTime, getItemName(result) + "_from_campfire_cooking", conditions);
+    protected void campfireCooking(List<Object> inputs, RecipeCategory category, ItemLike result, int cookingTime, ICondition... conditions) {
+        cooking(CampfireCookingRecipe::new, inputs, category, result, 0, cookingTime, getItemName(result) + "_from_campfire_cooking", conditions);
     }
     // Custom cooking time
-    protected void campfireCooking(List<Object> inputs, ItemLike result, float experience, int cookingTime, ICondition... conditions) {
-        campfireCooking(inputs, FOOD, result, experience, cookingTime, conditions);
+    protected void campfireCooking(List<Object> inputs, ItemLike result, int cookingTime, ICondition... conditions) {
+        campfireCooking(inputs, FOOD, result, cookingTime, conditions);
     }
     // Default all
-    protected void campfireCooking(List<Object> inputs, ItemLike result, float experience, ICondition... conditions) {
-        campfireCooking(inputs, result, experience, 600, conditions);
+    protected void campfireCooking(List<Object> inputs, ItemLike result, ICondition... conditions) {
+        campfireCooking(inputs, result, 600, conditions);
     }
     // SMITHING
     // Custom recipe category

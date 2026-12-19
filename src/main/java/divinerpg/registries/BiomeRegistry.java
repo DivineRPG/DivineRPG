@@ -34,7 +34,7 @@ public class BiomeRegistry {
 
         ARCANA = register("arcana"),
         ARCANA_DUNE_VALLEY = register("arcana/dune_valley"),
-        ARCANA_BARON_HIGHLANDS = register("arcana/baron_highlands"),
+        ARCANA_BARREN_HIGHLANDS = register("arcana/barren_highlands"),
 
         EDEN = register("eden"),
         EDEN_DRAVITE_CAVES = register("eden/dravite_caves"),

@@ -6,7 +6,7 @@
       "type": "minecraft:multi_noise",
       "biomes": [
         {
-          "biome": "divinerpg:arcana/baron_highlands",
+          "biome": "divinerpg:arcana/barren_highlands",
           "parameters": {
             "continentalness": 0.0,
             "depth": 0.304,

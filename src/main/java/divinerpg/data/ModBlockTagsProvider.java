@@ -154,7 +154,7 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
         tag(BASE_STONE_SKYTHERN).add(twilight.block().key());
         tag(BASE_STONE_MORTUM).add(twilight.block().key());
         tag(BASE_STONE_VETHEA).add(dreamStone.key());
-        tag(Tags.BlockItems.STONES.block()).add(frozen.block().key(), arcanite.block().key(), divineRock.key(), twilight.block().key(), milkStone.key(), scorchalt.block().key(), rayStone.block().key(), draughtStone.key(), dreamStone.key(), everstone.key(), darkEverstone.key(), whiteEverstone.key());
+        tag(Tags.BlockItems.STONES.block()).add(frozen.block().key(), arcanite.block().key(), divineRock.key(), twilight.block().key(), milkStone.key(), scorchalt.block().key(), rayStone.block().key(), draughtStone.key(), dreamStone.key(), everstone.key(), whiteEverstone.key(), darkEverstone.key());
 
         tag(Tags.BlockItems.COBBLESTONES_MOSSY.block()).add(divineMossStone.key());
         tag(COBBLESTONES_FROZEN.block()).add(cobbledFrozen.block().key());
