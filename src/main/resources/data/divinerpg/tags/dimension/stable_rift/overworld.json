@@ -1,5 +1,8 @@
 {
   "values": [
+    "overworld",
+    "the_nether",
+    "the_end",
     "divinerpg:iceika",
     "divinerpg:eden"
   ]
