@@ -1,20 +1,17 @@
 {
   "values": [
-    "divinerpg:frozen_gravel",
+    "#divinerpg:base_stone/iceika",
+    "#divinerpg:base_stone/arcana",
+    "#divinerpg:base_stone/eden",
+    "#divinerpg:base_stone/wildwood",
+    "#divinerpg:base_stone/apalachia",
+    "#divinerpg:base_stone/skythern",
+    "#divinerpg:base_stone/mortum",
+    "#divinerpg:base_stone/vethea",
     "#divinerpg:sands",
-    "divinerpg:soul_sludge_breakable",
-    "divinerpg:frozen_stone",
-    "divinerpg:cobbled_frozen_stone",
-    "divinerpg:cobaltite",
-    "divinerpg:arcanite_stone",
     "divinerpg:divine_rock",
-    "divinerpg:twilight_stone",
     "divinerpg:milk_stone",
-    "divinerpg:scorchalt",
-    "divinerpg:cobbled_scorchalt",
-    "divinerpg:exposed_scorchalt",
-    "divinerpg:ray_stone",
-    "divinerpg:draught_stone",
-    "divinerpg:dream_stone"
+    "divinerpg:soul_sludge_breakable",
+    "divinerpg:frozen_gravel"
   ]
 }

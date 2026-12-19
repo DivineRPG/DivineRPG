@@ -1,9 +1,9 @@
 {
   "values": [
-    "divinerpg:white_mushroom",
-    "divinerpg:hitchak",
-    "divinerpg:lamona",
-    "divinerpg:truffle",
+    "#divinerpg:foods/white_mushroom",
+    "#divinerpg:foods/truffle",
+    "#divinerpg:foods/hitchak",
+    "#divinerpg:foods/lamona",
     "divinerpg:dream_carrot"
   ]
 }

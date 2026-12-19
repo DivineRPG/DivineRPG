@@ -2,7 +2,7 @@
   "type": "enderio:alloy_smelting",
   "inputs": [
     {
-      "tag": "divinerpg:alloy_base/realmite"
+      "tag": "divinerpg:alloy_bases/realmite"
     },
     {
       "tag": "c:ender_pearls"

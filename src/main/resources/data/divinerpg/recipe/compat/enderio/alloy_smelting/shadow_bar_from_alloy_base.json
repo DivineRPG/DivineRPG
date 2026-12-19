@@ -2,10 +2,10 @@
   "type": "enderio:alloy_smelting",
   "inputs": [
     {
-      "tag": "divinerpg:alloy_base/arlemite"
+      "tag": "divinerpg:alloy_bases/arlemite"
     },
     {
-      "tag": "divinerpg:alloy_base/rupee"
+      "tag": "divinerpg:alloy_bases/rupee"
     }
   ],
   "energy": 6400,

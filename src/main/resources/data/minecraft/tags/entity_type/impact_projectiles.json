@@ -1,6 +1,6 @@
 {
   "values": [
-    "#divinerpg:projectile"
+    "#divinerpg:projectiles"
   ],
   "remove": [
     "divinerpg:ice_bullet",

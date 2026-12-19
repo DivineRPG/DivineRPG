@@ -215,13 +215,14 @@ public class TagRegistry {
 
     //Misc
         ARMOR_POUCHES = item("armor_pouches"),
-        FROSTED_ALLURE_CYCLE_ITEMS = item("frosted_allure_cycle_items"),
+        CYCLING_FROSTED_ALLURE = item("cycling_frosted_allure"),
         FURNACES = item("furnaces"),
         CLOCKS = TagKey.create(Registries.ITEM, ResourceLocation.parse("c:clocks"));
 
     public static final TagKey<Block>
         MINEABLE_WITH_SHICKAXE = block("mineable/shickaxe"),
         REPLACEABLE_BY_TREES_ICEIKA = block("replaceable_by_trees/iceika"),
+        PLACEABLE_BLOCKS_ICICLE = block("placeable_blocks/icicle"),
         FIRE_BLOCK = block("fire"),
         GATEWAY_RECEIVER = block("gateway_receiver"),
 
@@ -275,12 +276,12 @@ public class TagRegistry {
         RIFT_RESONATING_MORTUM = block("rift_resonating/mortum");
 
     public static final TagKey<Level>
-        STABLE_OVERWORLD_RIFT = level("stable_overworld_rift"),
-        STABLE_EDEN_RIFT = level("stable_eden_rift"),
-        STABLE_WILDWOOD_RIFT = level("stable_wildwood_rift"),
-        STABLE_APALACHIA_RIFT = level("stable_apalachia_rift"),
-        STABLE_SKYTHERN_RIFT = level("stable_skythern_rift"),
-        STABLE_MORTUM_RIFT = level("stable_mortum_rift");
+        STABLE_OVERWORLD_RIFT = level("stable_rift/overworld"),
+        STABLE_EDEN_RIFT = level("stable_rift/eden"),
+        STABLE_WILDWOOD_RIFT = level("stable_rift/wildwood"),
+        STABLE_APALACHIA_RIFT = level("stable_rift/apalachia"),
+        STABLE_SKYTHERN_RIFT = level("stable_rift/skythern"),
+        STABLE_MORTUM_RIFT = level("stable_rift/mortum");
 
     public static final TagKey<Fluid>
         SMOLDERING_TAR = fluid("smoldering_tar");

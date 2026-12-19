@@ -1,20 +1,20 @@
 {
   "values": [
-    "#divinerpg:wood_types/divine",
-    "#divinerpg:wood_types/shiverspine",
-    "#divinerpg:wood_types/auroraoak",
-    "#divinerpg:wood_types/cozybark",
-    "#divinerpg:wood_types/streamleaf",
-    "#divinerpg:wood_types/eucalyptus",
-    "#divinerpg:wood_types/eden",
-    "#divinerpg:wood_types/crimseeker",
-    "#divinerpg:wood_types/wildwood",
-    "#divinerpg:wood_types/apalachia",
-    "#divinerpg:wood_types/skythern",
-    "#divinerpg:wood_types/mortum",
-    "#divinerpg:wood_types/firewood",
-    "#divinerpg:wood_types/dreamwood",
-    "#divinerpg:wood_types/hyrewood",
-    "#divinerpg:wood_types/mintwood"
+    "#divinerpg:logs/divine",
+    "#divinerpg:logs/shiverspine",
+    "#divinerpg:logs/auroraoak",
+    "#divinerpg:logs/cozybark",
+    "#divinerpg:logs/streamleaf",
+    "#divinerpg:logs/eucalyptus",
+    "#divinerpg:logs/eden",
+    "#divinerpg:logs/crimseeker",
+    "#divinerpg:logs/wildwood",
+    "#divinerpg:logs/apalachia",
+    "#divinerpg:logs/skythern",
+    "#divinerpg:logs/mortum",
+    "#divinerpg:logs/firewood",
+    "#divinerpg:logs/dreamwood",
+    "#divinerpg:logs/hyrewood",
+    "#divinerpg:logs/mintwood"
   ]
 }

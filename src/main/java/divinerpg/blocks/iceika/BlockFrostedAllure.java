@@ -19,7 +19,7 @@ import javax.annotation.Nullable;
 import java.util.List;
 
 import static divinerpg.registries.BlockEntityRegistry.FROSTED_ALLURE;
-import static divinerpg.registries.TagRegistry.FROSTED_ALLURE_CYCLE_ITEMS;
+import static divinerpg.registries.TagRegistry.CYCLING_FROSTED_ALLURE;
 import static net.minecraft.stats.Stats.ITEM_USED;
 import static net.minecraft.world.level.block.state.properties.NoteBlockInstrument.CHIME;
 import static net.minecraft.world.level.material.MapColor.COLOR_LIGHT_BLUE;
@@ -41,7 +41,7 @@ public class BlockFrostedAllure extends BaseEntityBlock {
     }
     @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {builder.add(CATEGORY);}
     @Override public ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hitResult) {
-        if(stack.is(FROSTED_ALLURE_CYCLE_ITEMS)){
+        if(stack.is(CYCLING_FROSTED_ALLURE)){
             int currentCategory = state.getValue(CATEGORY);
             String[] messages = {
                     "frosted_allure.all",

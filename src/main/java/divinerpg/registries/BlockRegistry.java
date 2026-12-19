@@ -397,7 +397,7 @@ public class BlockRegistry {
 
     //Crimseeker
     crimseekerSapling = registerBlock("crimseeker_sapling", () -> new BlockModSapling(CRIMSON_STEM, new TreeGrower("crimseeker", Optional.empty(), Optional.of(ConfiguredFeatureKeys.WILDWOOD_TREE), Optional.empty()))),
-    crimmseekerLog = registerBlock("crimseeker_log", () -> new BlockModLog(CRIMSON_STEM, COLOR_RED)),
+    crimseekerLog = registerBlock("crimseeker_log", () -> new BlockModLog(CRIMSON_STEM, COLOR_RED)),
 
     //Wildwood Tree
     wildwoodSapling = registerBlock("wildwood_sapling", () -> new BlockModSapling(COLOR_LIGHT_BLUE, new TreeGrower("wildwood", Optional.empty(), Optional.of(ConfiguredFeatureKeys.WILDWOOD_TREE), Optional.empty()))),

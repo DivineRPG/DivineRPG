@@ -1,6 +1,6 @@
 {
   "type": "divinerpg:highest_ground",
-  "biomes": "#divinerpg:allows_iceika_village",
+  "biomes": "#divinerpg:has_structure/iceika_village",
   "step": "surface_structures",
   "spawn_overrides": {},
   "terrain_adaptation": "beard_thin",

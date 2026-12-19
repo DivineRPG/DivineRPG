@@ -1,14 +1,14 @@
 {
   "values": [
     "#divinerpg:tools/anchor",
-    "#divinerpg:tools/bow",
+    "#divinerpg:tools/harp",
+    "#divinerpg:tools/phaser",
+    "#divinerpg:tools/staff",
     "#divinerpg:tools/cannon",
+    "#divinerpg:tools/bow",
+    "#divinerpg:tools/shuriken",
     "#divinerpg:tools/disk",
     "#divinerpg:tools/dissipator",
-    "#divinerpg:tools/phaser",
-    "#divinerpg:tools/shuriken",
-    "#divinerpg:tools/sound",
-    "#divinerpg:tools/staff",
     "divinerpg:serenade_striker",
     "divinerpg:serenade_of_ice",
     "divinerpg:serenade_of_death",
@@ -21,5 +21,8 @@
     "divinerpg:firefly",
     "divinerpg:meriks_missile",
     "divinerpg:storm_sword"
+  ],
+  "remove": [
+    "divinerpg:staff_of_enrichment"
   ]
 }

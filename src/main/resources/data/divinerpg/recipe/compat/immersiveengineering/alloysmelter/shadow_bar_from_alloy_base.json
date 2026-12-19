@@ -1,10 +1,10 @@
 {
   "type": "immersiveengineering:alloy",
   "input0": {
-    "tag": "divinerpg:alloy_base/arlemite"
+    "tag": "divinerpg:alloy_bases/arlemite"
   },
   "input1": {
-    "tag": "divinerpg:alloy_base/rupee"
+    "tag": "divinerpg:alloy_bases/rupee"
   },
   "result": {
     "id": "divinerpg:shadow_bar",

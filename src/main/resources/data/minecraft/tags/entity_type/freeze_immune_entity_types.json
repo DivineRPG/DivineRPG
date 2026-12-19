@@ -1,23 +1,23 @@
 {
   "values": [
-    "divinerpg:alicanto",
     "divinerpg:blubbertusk",
-    "divinerpg:dolossal",
-    "divinerpg:kitra",
-    "divinerpg:fractite",
-    "divinerpg:frost",
-    "divinerpg:frozen_flesh",
-    "divinerpg:pale_archer",
-    "divinerpg:glacide",
-    "divinerpg:glacon",
-    "divinerpg:hastreus",
-    "divinerpg:mamoth",
-    "divinerpg:rollum",
-    "divinerpg:sabear",
-    "divinerpg:seng",
     "divinerpg:snow_skipper",
+    "divinerpg:wolpertinger",
+    "divinerpg:dolossal",
+    "divinerpg:mamoth",
     "divinerpg:workshop_merchant",
     "divinerpg:workshop_tinkerer",
-    "divinerpg:wolpertinger"
+    "divinerpg:rollum",
+    "divinerpg:pale_archer",
+    "divinerpg:frozen_flesh",
+    "divinerpg:alicanto",
+    "divinerpg:seng",
+    "divinerpg:sabear",
+    "divinerpg:hastreus",
+    "divinerpg:glacon",
+    "divinerpg:glacide",
+    "divinerpg:frost",
+    "divinerpg:fractite",
+    "divinerpg:kitra"
   ]
 }

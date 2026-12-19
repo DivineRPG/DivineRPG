@@ -3,7 +3,6 @@ package divinerpg.world.feature.decoration;
 import divinerpg.blocks.iceika.BlockIcicle;
 import divinerpg.registries.BlockRegistry;
 import net.minecraft.core.*;
-import net.minecraft.tags.BlockTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.Blocks;
@@ -13,6 +12,8 @@ import net.minecraft.world.level.levelgen.feature.*;
 import net.minecraft.world.level.levelgen.feature.configurations.PointedDripstoneConfiguration;
 import java.util.Optional;
 import java.util.function.Consumer;
+
+import static divinerpg.registries.TagRegistry.PLACEABLE_BLOCKS_ICICLE;
 
 public class Icicle extends Feature<PointedDripstoneConfiguration> {
    public Icicle() {
@@ -74,8 +75,8 @@ public class Icicle extends Feature<PointedDripstoneConfiguration> {
 	         });
 		}
 	}
-	public static boolean isIcicleBase(BlockState blockstate) {
-	   return blockstate.is(BlockTags.DRIPSTONE_REPLACEABLE) || blockstate.is(BlockTags.ICE) || blockstate.is(BlockRegistry.brittleLeaves.get()) || blockstate.is(BlockRegistry.shiverspineLog.get()) || blockstate.is(Blocks.GRAVEL);
+    public static boolean isIcicleBase(BlockState blockstate) {
+	   return blockstate.is(PLACEABLE_BLOCKS_ICICLE);
 	}
 	protected static void buildBaseToTipColumn(Direction p_159652_, int p_159653_, boolean p_159654_, Consumer<BlockState> p_159655_) {
 	      if (p_159653_ >= 3) {

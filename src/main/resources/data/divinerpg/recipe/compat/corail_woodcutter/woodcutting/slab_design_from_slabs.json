@@ -1,7 +1,7 @@
 {
   "type": "corail_woodcutter:woodcutting",
   "ingredient": {
-    "tag": "divinerpg:no_itself/wooden_slabs_no_slab_design"
+    "tag": "divinerpg:no_itself/wooden_slabs_no_design"
   },
   "result": {
     "id": "divinerpg:slab_design"

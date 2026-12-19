@@ -1,5 +1,9 @@
 {
   "values": [
+    "#divinerpg:armor/sets/bedrock",
+    "#divinerpg:armor/sets/ender",
+    "#divinerpg:armor/sets/divine",
+    "#divinerpg:tools/sword/divine",
     "divinerpg:divine_accumulator",
     "divinerpg:ender_scepter",
     "divinerpg:ghostbane",
@@ -11,7 +15,6 @@
     "divinerpg:bloodgem_sword",
     "divinerpg:inferno_sword",
     "divinerpg:enderice",
-    "#divinerpg:tools/sword/divine",
     "divinerpg:storm_sword",
     "divinerpg:shadow_saber",
     "divinerpg:arcanium_saber",
@@ -90,9 +93,6 @@
     "divinerpg:divine_axe",
     "divinerpg:divine_hoe",
     "divinerpg:divine_shickaxe",
-    "divinerpg:halite_shickaxe",
-    "#divinerpg:armor/sets/bedrock",
-    "#divinerpg:armor/sets/ender",
-    "#divinerpg:armor/sets/divine"
+    "divinerpg:halite_shickaxe"
   ]
 }

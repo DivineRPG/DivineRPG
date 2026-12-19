@@ -1,6 +1,5 @@
 {
   "values": [
-    "divinerpg:weak_arcana_potion",
-    "divinerpg:strong_arcana_potion"
+    "#divinerpg:drinks/arcana"
   ]
 }

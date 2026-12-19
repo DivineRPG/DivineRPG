@@ -1,11 +1,11 @@
 {
   "type": "immersiveengineering:arc_furnace",
   "input": {
-    "tag": "divinerpg:alloy_base/arlemite"
+    "tag": "divinerpg:alloy_bases/arlemite"
   },
   "additives": [
     {
-      "tag": "divinerpg:alloy_base/rupee"
+      "tag": "divinerpg:alloy_bases/rupee"
     }
   ],
   "energy": 51200,

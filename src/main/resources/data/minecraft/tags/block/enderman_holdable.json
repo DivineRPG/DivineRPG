@@ -1,12 +1,11 @@
 {
   "values": [
-    "divinerpg:frozen_gravel",
     "#divinerpg:sands",
+    "divinerpg:frozen_gravel",
     "divinerpg:glowsprout",
-    "divinerpg:lowsprout",
     "divinerpg:slowsprout",
+    "divinerpg:lowsprout",
     "divinerpg:lushroom",
-    "divinerpg:duncap",
     "divinerpg:truffle",
     "divinerpg:dreamglow"
   ]

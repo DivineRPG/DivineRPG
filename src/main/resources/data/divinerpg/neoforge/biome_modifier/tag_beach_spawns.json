@@ -1,6 +1,6 @@
 {
   "type": "neoforge:add_spawns",
-  "biomes": "#divinerpg:is_beach",
+  "biomes": "#divinerpg:is_shore",
   "spawners": [
     {
       "type": "divinerpg:crab",

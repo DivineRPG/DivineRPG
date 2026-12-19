@@ -1,10 +1,11 @@
 {
   "values": [
+    "#divinerpg:storage_blocks/shadow",
+    "#divinerpg:ores/torridite",
+    "#divinerpg:storage_blocks/raw_torridite",
+    "#divinerpg:storage_blocks/torridite",
     "#divinerpg:obsidians/crying",
     "divinerpg:darkstone",
-    "divinerpg:torridite_ore",
-    "divinerpg:raw_torridite_block",
-    "divinerpg:torridite_block",
     "divinerpg:icy_stone"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "type": "corail_woodcutter:woodcutting",
   "ingredient": {
-    "tag": "divinerpg:no_itself/wooden_stairs_no_stair_design"
+    "tag": "divinerpg:no_itself/wooden_stairs_no_design"
   },
   "result": {
     "id": "divinerpg:stair_design"

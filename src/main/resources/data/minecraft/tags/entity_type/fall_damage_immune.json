@@ -1,12 +1,5 @@
 {
   "values": [
-    "divinerpg:the_watcher",
-    "divinerpg:king_of_scorchers",
-    "divinerpg:kitra",
-    "divinerpg:ayeraco",
-    "divinerpg:parasecta",
-    "divinerpg:termasect",
-    "divinerpg:experienced_cori",
     "divinerpg:jungle_bat",
     "divinerpg:frost",
     "divinerpg:rainbour",
@@ -25,6 +18,13 @@
     "divinerpg:biphron",
     "divinerpg:lheiva",
     "divinerpg:lorga_flight",
-    "divinerpg:zoragon"
+    "divinerpg:zoragon",
+    "divinerpg:the_watcher",
+    "divinerpg:king_of_scorchers",
+    "divinerpg:kitra",
+    "divinerpg:ayeraco",
+    "divinerpg:parasecta",
+    "divinerpg:termasect",
+    "divinerpg:experienced_cori"
   ]
 }

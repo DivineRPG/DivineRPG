@@ -1,5 +1,6 @@
 {
   "values": [
+    "#divinerpg:foods/magic_meat",
     "divinerpg:bacon",
     "divinerpg:cooked_bacon",
     "divinerpg:raw_wolpertinger_meat",
@@ -7,7 +8,6 @@
     "divinerpg:raw_seng_meat",
     "divinerpg:seng_steak",
     "divinerpg:raw_empowered_meat",
-    "divinerpg:empowered_meat",
-    "#divinerpg:foods/magic_meat"
+    "divinerpg:empowered_meat"
   ]
 }

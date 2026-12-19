@@ -1,26 +1,21 @@
 {
   "values": [
-    "#divinerpg:lamps/metal",
+    "#divinerpg:ores/realmite",
+    "#divinerpg:storage_blocks/raw_realmite",
+    "#divinerpg:storage_blocks/realmite",
+    "#divinerpg:ores/oxdrite",
+    "#divinerpg:storage_blocks/raw_oxdrite",
+    "#divinerpg:storage_blocks/oxdrite",
+    "#divinerpg:storage_blocks/raw_arcanium",
     "#divinerpg:storage_blocks/irreversible/steel",
-    "divinerpg:steel_door",
-    "divinerpg:realmite_ore",
-    "divinerpg:realmite_ore_deepslate",
-    "divinerpg:raw_realmite_block",
-    "divinerpg:realmite_block",
-    "divinerpg:oxdrite_ore",
-    "divinerpg:raw_oxdrite_block",
-    "divinerpg:oxdrite_block",
+    "#divinerpg:metal_spike_blocks",
+    "#divinerpg:lamps/metal",
     "divinerpg:cut_oxdrite",
     "divinerpg:cut_oxdrite_stairs",
     "divinerpg:cut_oxdrite_slab",
     "divinerpg:arcana_portal_frame",
     "divinerpg:arcanium_metal_breakable",
-    "divinerpg:raw_arcanium",
-    "divinerpg:arcanium_block",
-    "divinerpg:spike_block",
-    "divinerpg:hot_spike_block",
     "divinerpg:acceleron",
-    "divinerpg:elevantium",
-    "divinerpg:barred_door"
+    "divinerpg:elevantium"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "values": [
     "#snow",
+    "#ice",
     "divinerpg:snow_bricks",
-    "divinerpg:icy_stone",
-    "#ice"
+    "divinerpg:icy_stone"
   ]
 }

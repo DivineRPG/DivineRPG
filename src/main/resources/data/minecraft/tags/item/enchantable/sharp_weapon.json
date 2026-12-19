@@ -6,6 +6,7 @@
     "#divinerpg:tools/hammer",
     "#divinerpg:tools/knife",
     "#divinerpg:tools/maul",
-    "#divinerpg:tools/spear"
+    "#divinerpg:tools/spear",
+    "#divinerpg:tools/trident"
   ]
 }

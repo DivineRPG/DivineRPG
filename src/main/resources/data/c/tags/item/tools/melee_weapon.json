@@ -5,9 +5,10 @@
     "#divinerpg:tools/sword",
     "#divinerpg:tools/axe",
     "#divinerpg:tools/spear",
+    "#divinerpg:tools/trident",
     "#divinerpg:tools/claw",
-    "#divinerpg:tools/hammer",
     "#divinerpg:tools/maul",
+    "#divinerpg:tools/hammer",
     "#divinerpg:tools/anchor"
   ]
 }
