@@ -121,15 +121,15 @@ public class Ticker {
                 prevState = state = level.getBlockState(position);
                 if(state.isAir()) continue;
                 for(FireConversionRecipe recipe : recipes) if(recipe.inputState().test(state, level.random)) {
-                    level.setBlock(position, Blocks.AIR.defaultBlockState(), Block.UPDATE_NONE);
+                    level.setBlock(position, Blocks.AIR.defaultBlockState(), Block.UPDATE_ALL);
                     Direction.Axis axis;
                     if(recipe.frame().isPresent() && recipe.portal().isPresent() && (axis = Utils.checkForFrame(level, position, recipe.frame().get())) != null) {
                         if(!level.isClientSide) Utils.spreadBlock(level, recipe.portal().get().getState(level.random, position).setValue(BlockStateProperties.HORIZONTAL_AXIS, axis), position, Blocks.AIR, axis);
                         level.playSound(null, pos, SoundEvents.FLINTANDSTEEL_USE, SoundSource.BLOCKS, 1, level.random.nextFloat() * .4F + .8F);
-                        level.playSound(null, pos, SoundRegistry.PORTAL_CREATION.get(), SoundSource.BLOCKS, 1, 1F);
+                        level.playSound(null, pos, SoundRegistry.PORTAL_CREATION.get(), SoundSource.BLOCKS, 1, 1);
                         if(recipe.outputState().isPresent()) prevState = recipe.outputState().get().getState(level.getRandom(), position);
                         state = Blocks.AIR.defaultBlockState();
-                    } else if(recipe.outputState().isPresent()) level.setBlock(position, state = recipe.outputState().get().getState(level.getRandom(), position), 3);
+                    } else if(recipe.outputState().isPresent()) level.setBlock(position, state = recipe.outputState().get().getState(level.getRandom(), position), Block.UPDATE_ALL);
                     else level.setBlock(position, prevState, Block.UPDATE_NONE);
                     if(recipe.outputItem().isPresent()) {
                         ItemStack output = recipe.outputItem().get().copy();
@@ -147,8 +147,8 @@ public class Ticker {
                     } if(state.isAir()) {
                         if(prevState.is(BlockRegistry.icyFire)) level.playSound(null, position, SoundRegistry.FREEZE.get(), SoundSource.BLOCKS, .8F, 1.5F);
                         else if(prevState.is(BlockRegistry.enchantedFlame)) {
-                            level.playSound(null, position, SoundEvents.ENCHANTMENT_TABLE_USE, SoundSource.BLOCKS, 0.8F, 1.2F);
-                            level.playSound(null, position, SoundEvents.ENDERMAN_TELEPORT, SoundSource.BLOCKS, 0.8F, 1F);
+                            level.playSound(null, position, SoundEvents.ENCHANTMENT_TABLE_USE, SoundSource.BLOCKS, .8F, 1.2F);
+                            level.playSound(null, position, SoundEvents.ENDERMAN_TELEPORT, SoundSource.BLOCKS, .8F, 1F);
                         } else if(prevState.is(BlockTags.FIRE)) level.playSound(null, position, SoundEvents.FIRE_EXTINGUISH, SoundSource.BLOCKS);
                         else if(prevState.getFluidState().is(FluidRegistry.SMOLDERING_TAR_FLUID.get())) {
                             level.playSound(null, position, SoundEvents.LAVA_EXTINGUISH, SoundSource.BLOCKS, 1, 1);
@@ -157,7 +157,7 @@ public class Ticker {
                     } else if(state.is(BlockRegistry.icyFire)) {
                         if(prevState.is(BlockRegistry.icyFire)) level.playSound(null, position, SoundRegistry.FREEZE.get(), SoundSource.BLOCKS, .8F, 1.5F);
                         else level.playSound(null, position, SoundRegistry.FREEZE.get(), SoundSource.BLOCKS, 1, 1);
-                    } else if(state.is(BlockRegistry.hellFire)) {
+                    } else if(state.is(BlockRegistry.hellfire)) {
                         level.sendParticles(ParticleTypes.SOUL, i.getX(), i.getY(), i.getZ(), 4, .2, .2, .2, 0);
                         level.playSound(null, position, SoundEvents.SCULK_SHRIEKER_SHRIEK, SoundSource.BLOCKS, .7F, 1.5F);
                         level.playSound(null, position, SoundEvents.FIRECHARGE_USE, SoundSource.BLOCKS, 1, 1);

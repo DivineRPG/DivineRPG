@@ -974,7 +974,7 @@ public class BlockRegistry {
     //Fire
     bonfire = registerBlock("bonfire", () -> new Bonfire(Properties.ofFullCopy(Blocks.CAMPFIRE))),
     icyFire = registerBlock("icy_fire", () -> new BlockIcyFire(Properties.ofFullCopy(Blocks.SOUL_FIRE))),
-    hellFire = registerBlock("hellfire", () -> new Fire(8F)),
+    hellfire = registerBlock("hellfire", () -> new Fire(8)),
     divineFlame = registerBlock("divine_flame", DivineFlame::new),
     wildFlame = registerBlock("wild_flame", WildFlame::new),
     enchantedFlame = registerBlock("enchanted_flame", EnchantedFlame::new),
